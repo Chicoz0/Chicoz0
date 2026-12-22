@@ -10,16 +10,14 @@ I believe work has a social role, and that technology is at its best when it mak
 
 ### 🔭 What I'm up to
 
-- **Full-stack developer at [CÉOS](https://ceos.ufsc.br/)**, a GovTech platform that unifies and manages data for investigative work. I split my time between frontend and backend: features, permissions, auth, complex filters, file uploads and performance.
-- **AI agent developer on AI-CÉOS**, the project's AI agent: a ReAct loop built with LangGraph that answers questions by calling MCP tools on the user's behalf. My part in it:
+- **Full-stack developer at [CÉOS](https://ceos.ufsc.br/)**, a GovTech platform that unifies and manages data for investigative work. I split my time between frontend and backend: features, permissions, auth, complex filters, file uploads and performance. It's also where I care most about software quality, bringing test-driven development into my day-to-day work.
+- **AI agent developer on AI-CÉOS**, the project's AI agent: a ReAct loop built with LangChain and LangGraph that answers questions by calling MCP tools on the user's behalf. It's where I practice agentic development, including Langfuse and test-driven development applied to agents. My part in it:
   - **Runs.** I helped design the run model and decouple agent execution from HTTP requests. Each question becomes a background run that the user can follow live over Server-Sent Events, cancel, or come back to after a page refresh.
-  - **Auth.** I worked across the agent's whole authentication system, so every tool call reaches the data with the user's own permissions.
+  - **Auth.** I worked on the agent's authentication, so tools act with the user's own permissions.
   - **Tools.** I keep improving how the agent works with specific tools.
 - **B.Sc. in Information Systems at UFSC** (2025–2029).
 - **Currently studying:**
   - **My master's proposal:** specializing small language models, with little expert data, to write well-grounded investigative reports for the public sector.
-  - **Building AI agents:** agentic development with LangChain and Langfuse.
-  - **Software quality:** test-driven development applied to AI agents.
   - **Software scalability:** load testing with k6, messaging, queues, caching, database sharding, read replicas, CQRS and the Observer pattern.
   - **Statistics and machine learning.**
 
@@ -62,25 +60,16 @@ I believe work has a social role, and that technology is at its best when it mak
 ### 🧭 What I care about
 
 - **Work with a purpose.** I want what I build to solve real problems for real people. I have a special appreciation for health, education, public management, law and access to information.
-- **Understand the pain before writing the code.** A solution that looks great to the developer is worth nothing if the user never uses it.
-- **Good work is teamwork.** I like listening, respecting different points of view and helping the people around me grow.
+- **People first.** The user and the team. A solution is only good if someone actually uses it, and good work only happens when people listen to each other.
 - **Always learning.** I was a teaching assistant for 20+ classes and a clinical researcher before I ever wrote a line of code. I'm still a student, and I always will be.
-- **People first.** I look for places and decisions that put human wellbeing ahead of profit at any cost.
 
 ### 📂 Where's the code?
 
-Most of what I write today lives in private repositories and in my university's GitLab, so this profile is quieter than my actual week. What you'll find here are study projects and experiments. If you'd like to know more about my work, just ask.
-
-### 🎓 Background
-
-- **B.Sc. in Information Systems**, UFSC (ongoing, 2025–2029)
-- **Multiprofessional Residency in Health (Intensive Care)**, HU/UFSC (2021–2023)
-- **B.Sc. in Physiotherapy**, UFSC (2015–2020)
-- Academic CV: [Lattes](http://lattes.cnpq.br/9487566527044104)
+Most of it lives in private repositories and in my university's GitLab. What you'll find here are study projects and experiments.
 
 ### 📫 Let's talk
 
-I'm always happy to chat with people building technology that matters, and with anyone thinking about a career change of their own. Fluent in Portuguese and English.
+Always happy to chat about technology that matters, or about changing careers.
 
 <a href="mailto:franciscolemosfisio@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/chicos0" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge"></a>
